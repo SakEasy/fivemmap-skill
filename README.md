@@ -1,4 +1,4 @@
-# fivem-claude-skills
+# fivemmap-skill
 
 Claude Code skills and tools for FiveM / GTA V map and prop making, shared by the EasyDev Community.
 สกิล Claude Code และเครื่องมือสำหรับทำแมพและพร็อพ FiveM / GTA V แจกฟรีโดยชุมชน EasyDev
